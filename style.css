@@ -1,0 +1,127 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(241, 245, 245);
+}
+
+.nav{
+    padding: 10px;
+    color: darkmagenta;
+    height: 60px;
+    font-size: 13px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid lightgray;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: white;
+
+}
+
+.svg-menu {
+
+    width: 25px;
+    height: 25px;
+}
+
+.titre-niveau1 {
+    padding-right: 20px;
+    border-right: 1px solid lightblue;
+}
+.puzzle-container{
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+}
+.puzzle-pioche {
+    display: grid;
+    grid-template-columns: repeat(3, 126px);
+    gap: 20px;
+}
+
+.puzzle-piece {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 0;
+}
+
+.emplacement{
+    width: 100px;
+    height: 100px;
+    outline: 1px dashed lightgray;
+    border-radius: 5px;
+}
+
+.pioche {
+    width: 126px;
+    height: 100px;
+    background-image: url('https://cdn.cultura.com/cdn-cgi/image/width=1600/media/pim/69_4488206_2_30_FR.jpeg');
+    background-size: 300px 300px;
+    border-radius: 5px;
+}
+
+
+.pioche[data-id="1"] { background-position: 0 0; }
+.pioche[data-id="2"] { background-position: -100px 0; }
+.pioche[data-id="3"] { background-position: -200px 0; }
+.pioche[data-id="4"] { background-position: 0 -100px; }
+.pioche[data-id="5"] { background-position: -100px -100px; }
+.pioche[data-id="6"] { background-position: -200px -100px; }
+.pioche[data-id="7"] { background-position: 0 -200px; }
+.pioche[data-id="8"] { background-position: -100px -200px; }
+.pioche[data-id="9"] { background-position: -200px -200px; }
+
+
+.pioche[data-id="1"], .pioche[data-id="4"], .pioche[data-id="7"] {
+    clip-path: path("M0,0 H100 V43 A14 14 0 1 1 100 57 V100 H0 Z");
+}
+.pioche[data-id="2"], .pioche[data-id="5"], .pioche[data-id="8"] {
+    clip-path: path("M0,0 H100 V43 A14 14 0 1 1 100 57 V100 H0 V57 A14 14 0 1 0 0 43 Z");
+}
+.pioche[data-id="3"], .pioche[data-id="6"], .pioche[data-id="9"] {
+    clip-path: path("M0,0 H100 V100 H0 V57 A14 14 0 1 0 0 43 Z");
+}
+
+.puzzle-piece.termine {
+    animation: victoire 0.8s ease;
+}
+
+.puzzle-piece.termine .pioche {
+    animation: brillance 1.2s ease;
+}
+.btn-restart{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.btn-restart-puzzle{
+    padding: 20px;
+    width: 150px;
+    border-radius: 20px;
+    background-color: darkmagenta;
+    color: white;
+    font-size: 15px;
+}
+
+@keyframes victoire {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@keyframes brillance {
+    0%   { filter: brightness(1); }
+    50%  { filter: brightness(1.6); }
+    100% { filter: brightness(1); }
+}

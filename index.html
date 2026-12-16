@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="index.js" defer></script>
+
+    <title>Puzzle</title>
+</head>
+<body>
+<div class="principal">
+    <div class="nav">
+        <div class=" menu">
+            <div class="titre-niveau1">
+                <h1>TourEiffel</h1>
+            </div>
+            <a class="lien-menu" href="index.html"><img class="svg-menu" src="/shared/assets/home-cinema.png" alt="home-menu"></a>
+            <a class="lien-menu" href="index.html"><img class="svg-menu" src="/shared/assets/information.png" alt="about-us"> </a>
+            <a class="lien-menu" href="index.html"><img class="svg-menu" src="/shared/assets/contact.png" alt="about-us"></a>
+            <a class="lien-menu" href="index.html"><img class="svg-menu " src="/shared/assets/login.png" alt="about-us"></a>
+
+        </div>
+    </div>
+    <div class="wrapper">
+        <div class="puzzle-container">
+            <div class="puzzle-pioche">
+                <div class="pioche" draggable="true" data-id="1"></div>
+                <div class="pioche"  draggable="true" data-id="2"></div>
+                <div class="pioche" draggable="true" data-id="3"></div>
+                <div class="pioche" draggable="true" data-id="4"></div>
+                <div class="pioche" draggable="true" data-id="5"></div>
+                <div class="pioche" draggable="true" data-id="6"></div>
+                <div class="pioche" draggable="true" data-id="7"></div>
+                <div class="pioche" draggable="true" data-id="8"></div>
+                <div class="pioche" draggable="true" data-id="9"></div>
+
+
+            </div>
+            <div class="puzzle-piece">
+                <div class="emplacement" data-id="1"></div>
+                <div class="emplacement" data-id="2"></div>
+                <div class="emplacement" data-id="3"></div>
+                <div class="emplacement" data-id="4"></div>
+                <div class="emplacement" data-id="5"></div>
+                <div class="emplacement" data-id="6"></div>
+                <div class="emplacement" data-id="7"></div>
+                <div class="emplacement" data-id="8"></div>
+                <div class="emplacement" data-id="9"></div>
+
+            </div>
+        </div>
+        <div class="btn-restart">
+            <button class="btn-restart-puzzle">Recommencer</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
